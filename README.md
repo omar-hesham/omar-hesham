@@ -8,7 +8,7 @@
 
 <img src="https://raw.githubusercontent.com/a-y-ibrahim/a-y-ibrahim/main/assets/deco-1.png" width="34" alt="waving hand" />&nbsp;&nbsp;
 <a href="https://github.com/omar-hesham"><img src="https://img.shields.io/badge/GitHub-omar--hesham-8B7CF0?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/omar-hesham/"><img src="https://img.shields.io/badge/LinkedIn-Connect-5DCAA5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/omar-hesham-1983-08-19-eg/"><img src="https://img.shields.io/badge/LinkedIn-Connect-5DCAA5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e" alt="LinkedIn" /></a>
 <a href="mailto:contact@example.com"><img src="https://img.shields.io/badge/Email-Say%20hi-F0997B?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=1a1a2e" alt="Email" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=omar-hesham&style=for-the-badge&color=8B7CF0&label=PROFILE+VIEWS" alt="Profile views" />
