@@ -101,10 +101,10 @@ Write a sentence or two explaining what the project does, the technologies used,
 ## <img src="https://raw.githubusercontent.com/a-y-ibrahim/a-y-ibrahim/main/assets/anim-1.gif" width="30" alt="sparkles" /> GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=omar-hesham&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1020" alt="Omar's GitHub Stats" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=omar-hesham&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1020" alt="Omar's GitHub Stats" />
   <br/>
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omar-hesham&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1020" alt="Top Languages" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=omar-hesham&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1020" alt="Top Languages" />
 </div>
 
 <br />
