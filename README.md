@@ -98,17 +98,13 @@ Write a sentence or two explaining what the project does, the technologies used,
 
 </div>
 
-## <img src="https://raw.githubusercontent.com/a-y-ibrahim/a-y-ibrahim/main/assets/anim-1.gif" width="30" alt="sparkles" /> Watch the snake eat my contributions
+## <img src="https://raw.githubusercontent.com/a-y-ibrahim/a-y-ibrahim/main/assets/anim-1.gif" width="30" alt="sparkles" /> GitHub Stats
 
 <div align="center">
-
-<!-- NOTE: The snake animation requires setting up a GitHub Action in your repo to generate the image. -->
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omar-hesham/omar-hesham/output/github-snake-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/omar-hesham/omar-hesham/output/github-snake.svg" />
-<img src="https://raw.githubusercontent.com/omar-hesham/omar-hesham/output/github-snake.svg" width="100%" alt="Contribution snake animation" />
-</picture>
-
+  <img src="https://github-readme-stats.vercel.app/api?username=omar-hesham&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1020" alt="Omar's GitHub Stats" />
+  <br/>
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omar-hesham&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1020" alt="Top Languages" />
 </div>
 
 <br />
